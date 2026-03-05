@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGen Consulting | ITコンサルティング</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap');
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        /* Modal Animation */
+        .modal-enter {
+            opacity: 0;
+            transform: scale(0.95);
+        }
+        .modal-enter-active {
+            opacity: 1;
+            transform: scale(1);
+            transition: opacity 0.3s ease-out, transform 0.3s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Header -->
+    <header class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-900">NextGen <span class="text-blue-600">Consulting</span></div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#about" class="hover:text-blue-600 transition">会社案内</a>
+                <a href="#services" class="hover:text-blue-600 transition">サービス</a>
+                <a href="#cases" class="hover:text-blue-600 transition">実績紹介</a>
+                <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">お問い合わせ</a>
+            </div>
+            <div class="md:hidden text-2xl cursor-pointer">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-32 pb-20 md:pt-48 md:pb-32 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                テクノロジーで、<br class="hidden md:block">ビジネスの未来をデザインする。
+            </h1>
+            <p class="text-xl md:text-2xl mb-10 text-blue-100 max-w-2xl mx-auto">
+                経営戦略とITを融合させ、お客様のDXを加速させるパートナー。
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-white text-blue-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition shadow-lg text-center">
+                    無料相談を予約する
+                </a>
+                <a href="#services" class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/10 transition text-center">
+                    サービスを見る
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <!-- Vision & Intro -->
+            <div class="flex flex-wrap items-center mb-20">
+                <div class="w-full md:w-1/2 mb-12 md:mb-0">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800" alt="Consulting Team" class="rounded-2xl shadow-2xl">
+                </div>
+                <div class="w-full md:w-1/2 md:pl-16">
+                    <span class="text-blue-600 font-bold uppercase tracking-widest text-sm">Message</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-6 text-blue-900">「変革を、日常に。」</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">
+                        現代のビジネスシーンにおいて、ITは単なるツールではなく、戦略の核となっています。私たちは、最新のテクノロジーを深く理解し、それをお客様の独自の強みと掛け合わせることで、新しい価値を創造します。
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        NextGen Consultingは、複雑化するデジタル環境において、企業の持続的な成長を支援するために設立されました。単なるシステムの導入ではなく、「経営に貢献するIT」をモットーに、中長期的な戦略立案から実行までをワンストップでサポートします。
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 border-t pt-8">
+                        <div>
+                            <h4 class="font-bold text-2xl text-blue-900">100+</h4>
+                            <p class="text-gray-500 text-sm">支援プロジェクト数</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-2xl text-blue-900">95%</h4>
+                            <p class="text-gray-500 text-sm">クライアント継続率</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Our Values -->
+            <div class="mb-20">
+                <div class="text-center mb-12">
+                    <h3 class="text-2xl md:text-3xl font-bold">私たちの強み</h3>
+                    <div class="w-16 h-1 bg-blue-600 mx-auto mt-4"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="p-8 border border-gray-100 rounded-xl bg-gray-50">
+                        <i class="fas fa-microchip text-blue-600 text-3xl mb-4"></i>
+                        <h4 class="text-xl font-bold mb-3">圧倒的な技術知見</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">AI、クラウド、セキュリティ、IoTなど、常に最先端の技術動向をアップデートし、最適な技術選定を行います。</p>
+                    </div>
+                    <div class="p-8 border border-gray-100 rounded-xl bg-gray-50">
+                        <i class="fas fa-handshake text-blue-600 text-3xl mb-4"></i>
+                        <h4 class="text-xl font-bold mb-3">現場主義の伴走支援</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">レポートを提出して終わりではありません。現場に入り込み、定着するまで泥臭くサポートするのが私たちのスタイルです。</p>
+                    </div>
+                    <div class="p-8 border border-gray-100 rounded-xl bg-gray-50">
+                        <i class="fas fa-chart-line text-blue-600 text-3xl mb-4"></i>
+                        <h4 class="text-xl font-bold mb-3">ROIへの徹底したこだわり</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">投資に対してどのような成果が得られるか、定量的な目標設定と検証を重視します。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Corporate Profile Table -->
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-bold">会社概要</h3>
+                </div>
+                <div class="overflow-hidden border border-gray-200 rounded-lg">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <tr>
+                                <th class="px-6 py-4 text-left text-sm font-bold text-gray-700 bg-gray-50 w-1/3">社名</th>
+                                <td class="px-6 py-4 text-sm text-gray-600 font-medium">NextGen Consulting 株式会社</td>
+                            </tr>
+                            <tr>
+                                <th class="px-6 py-4 text-left text-sm font-bold text-gray-700 bg-gray-50">設立</th>
+                                <td class="px-6 py-4 text-sm text-gray-600">2015年4月1日</td>
+                            </tr>
+                            <tr>
+                                <th class="px-6 py-4 text-left text-sm font-bold text-gray-700 bg-gray-50">代表取締役</th>
+                                <td class="px-6 py-4 text-sm text-gray-600">IT 太郎</td>
+                            </tr>
+                            <tr>
+                                <th class="px-6 py-4 text-left text-sm font-bold text-gray-700 bg-gray-50">所在地</th>
+                                <td class="px-6 py-4 text-sm text-gray-600">〒100-0005 東京都千代田区丸の内 1-2-3 丸の内センタービル 12F</td>
+                            </tr>
+                            <tr>
+                                <th class="px-6 py-4 text-left text-sm font-bold text-gray-700 bg-gray-50">資本金</th>
+                                <td class="px-6 py-4 text-sm text-gray-600">50,000,000円</td>
+                            </tr>
+                            <tr>
+                                <th class="px-6 py-4 text-left text-sm font-bold text-gray-700 bg-gray-50">従業員数</th>
+                                <td class="px-6 py-4 text-sm text-gray-600">45名（パートナー含む）</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">サービス案内</h2>
+                <p class="text-gray-600 text-lg">企業のフェーズに合わせた最適なソリューションを提供し、課題解決へと導きます。</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 flex items-center justify-center rounded-lg mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i class="fas fa-lightbulb text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">IT戦略・DXコンサルティング</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">現状のビジネスプロセスの分析を行い、デジタル技術を活用した業務変革と競争力強化のロードマップを策定します。</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 flex items-center justify-center rounded-lg mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i class="fas fa-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">システム開発・導入支援</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">最適なERP、CRMの選定から、独自の業務アプリケーションの開発まで、技術選定とプロジェクト管理を支援します。</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 flex items-center justify-center rounded-lg mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">セキュリティ・基盤構築</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">クラウド移行の推進や、サイバー攻撃から企業の資産を守るための強固なセキュリティアーキテクチャを構築します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Section -->
+    <section id="cases" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">実績紹介</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Case 1 -->
+                <div class="flex flex-col md:flex-row bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition">
+                    <div class="md:w-1/3 bg-cover bg-center h-48 md:h-auto" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=400')"></div>
+                    <div class="p-8 md:w-2/3">
+                        <span class="text-xs font-bold bg-blue-100 text-blue-600 px-3 py-1 rounded-full">製造業</span>
+                        <h3 class="text-xl font-bold mt-3 mb-3">在庫管理システムの刷新でコスト30%削減</h3>
+                        <p class="text-gray-600 text-sm mb-4">レガシーシステムからクラウドへの移行を行い、リアルタイムでの在庫可視化を実現しました。</p>
+                        <button onclick="openModal('case1')" class="text-blue-600 font-bold hover:text-blue-800 transition flex items-center">
+                            詳しく見る <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- Case 2 -->
+                <div class="flex flex-col md:flex-row bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition">
+                    <div class="md:w-1/3 bg-cover bg-center h-48 md:h-auto" style="background-image: url('https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&q=80&w=400')"></div>
+                    <div class="p-8 md:w-2/3">
+                        <span class="text-xs font-bold bg-green-100 text-green-600 px-3 py-1 rounded-full">小売・EC</span>
+                        <h3 class="text-xl font-bold mt-3 mb-3">OMO戦略による売上150%アップ</h3>
+                        <p class="text-gray-600 text-sm mb-4">実店舗とECの顧客データを統合。パーソナライズされたマーケティング施策を支援しました。</p>
+                        <button onclick="openModal('case2')" class="text-blue-600 font-bold hover:text-blue-800 transition flex items-center">
+                            詳しく見る <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Background -->
+    <div id="caseModal" class="fixed inset-0 bg-black/60 z-[100] hidden flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white w-full max-w-3xl rounded-2xl max-h-[90vh] overflow-y-auto relative shadow-2xl modal-enter" id="modalContent">
+            <!-- Close Button -->
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-900 transition text-2xl z-10">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div id="modalBody">
+                <!-- Dynamic Content Loads Here -->
+            </div>
+
+            <div class="p-8 bg-gray-50 border-t flex justify-end">
+                <button onclick="closeModal()" class="px-6 py-2 bg-gray-200 text-gray-700 font-bold rounded-lg hover:bg-gray-300 transition">
+                    閉じる
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto bg-white text-gray-900 rounded-2xl overflow-hidden shadow-2xl flex flex-wrap">
+                <div class="w-full md:w-2/5 bg-blue-800 p-12 text-white">
+                    <h2 class="text-3xl font-bold mb-6">お問い合わせ</h2>
+                    <p class="text-blue-100 mb-8 leading-relaxed">まずは無料相談からお気軽にお声がけください。2営業日以内に担当者よりご連絡いたします。</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-4 text-blue-300"></i>
+                            <span>03-XXXX-XXXX</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-4 text-blue-300"></i>
+                            <span>info@nextgen-consulting.jp</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-4 text-blue-300"></i>
+                            <span>東京都千代田区丸の内 1-2-3</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-3/5 p-12">
+                    <form id="contactForm" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-bold mb-2">お名前</label>
+                            <input type="text" placeholder="山田 太郎" class="w-full px-4 py-3 rounded-lg border focus:border-blue-500 focus:outline-none transition" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">メールアドレス</label>
+                            <input type="email" placeholder="example@mail.com" class="w-full px-4 py-3 rounded-lg border focus:border-blue-500 focus:outline-none transition" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">相談内容</label>
+                            <select class="w-full px-4 py-3 rounded-lg border focus:border-blue-500 focus:outline-none transition">
+                                <option>IT戦略・DXについて</option>
+                                <option>システム開発について</option>
+                                <option>採用について</option>
+                                <option>その他</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">メッセージ</label>
+                            <textarea rows="4" placeholder="具体的なお悩みをご記入ください" class="w-full px-4 py-3 rounded-lg border focus:border-blue-500 focus:outline-none transition"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white font-bold py-4 rounded-lg hover:bg-blue-700 transition shadow-lg">
+                            送信する
+                        </button>
+                    </form>
+                    <div id="successMessage" class="hidden text-center py-10">
+                        <div class="text-green-500 text-5xl mb-4"><i class="fas fa-check-circle"></i></div>
+                        <h3 class="text-xl font-bold">送信が完了しました</h3>
+                        <p class="text-gray-500">お問い合わせありがとうございます。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="text-2xl font-bold text-white mb-6">NextGen <span class="text-blue-500">Consulting</span></div>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="hover:text-white transition"><i class="fab fa-linkedin text-xl"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-twitter text-xl"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-facebook text-xl"></i></a>
+            </div>
+            <p class="text-sm">&copy; 2024 NextGen Consulting Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Case Study Data
+        const casesData = {
+            case1: {
+                title: "製造業：在庫管理システムの刷新でコスト30%削減",
+                tag: "製造業 / クラウド移行",
+                image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
+                background: "創業50年の老舗メーカー様。20年以上前に構築されたオンプレミスのレガシーシステムが業務の足かせとなっていました。",
+                problem: "在庫の反映に半日のタイムラグがあり、過剰在庫と欠品が常態化。メンテナンス費用も年間数百万円に膨らんでいました。",
+                solution: "AWSを活用したクラウドベースのリアルタイム在庫管理システムを構築。RFIDを導入し、入出庫作業を自動化しました。",
+                result: "在庫精度が99.8%まで向上。欠品による機会損失をゼロにし、物流コストを全体で30%削減することに成功しました。"
+            },
+            case2: {
+                title: "小売・EC：OMO戦略による売上150%アップ",
+                tag: "小売・流通 / OMO・DX",
+                image: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&q=80&w=800",
+                background: "全国に50店舗を展開するアパレルブランド様。ECサイトと実店舗の顧客データが分断されており、機会損失が発生していました。",
+                problem: "「店舗で見た商品を家で買いたい」といった顧客ニーズに対応できず、リピート率が伸び悩んでいました。",
+                solution: "共通ポイント・共通在庫管理基盤を導入。モバイルアプリを刷新し、店舗での試着予約や在庫確認をシームレスに行える環境を整備しました。",
+                result: "アプリ導入後のリピート率が40%向上。実店舗とECを併用する「マルチチャネル顧客」が増加し、前年比売上150%を達成しました。"
+            }
+        };
+
+        // Modal Logic
+        function openModal(id) {
+            const data = casesData[id];
+            const modal = document.getElementById('caseModal');
+            const content = document.getElementById('modalContent');
+            const body = document.getElementById('modalBody');
+
+            body.innerHTML = `
+                <div class="h-64 bg-cover bg-center" style="background-image: url('${data.image}')"></div>
+                <div class="p-8">
+                    <span class="text-blue-600 font-bold text-sm uppercase tracking-widest">${data.tag}</span>
+                    <h2 class="text-3xl font-bold mt-2 mb-6 text-blue-900">${data.title}</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="font-bold text-lg mb-2 border-l-4 border-blue-600 pl-3">背景</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">${data.background}</p>
+                            
+                            <h4 class="font-bold text-lg mb-2 border-l-4 border-red-500 pl-3">課題</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">${data.problem}</p>
+                        </div>
+                        <div class="bg-blue-50 p-6 rounded-xl">
+                            <h4 class="font-bold text-lg mb-2 text-blue-900">解決策</h4>
+                            <p class="text-gray-700 text-sm leading-relaxed mb-6">${data.solution}</p>
+                            
+                            <h4 class="font-bold text-lg mb-2 text-green-700">成果</h4>
+                            <p class="text-green-900 font-bold leading-relaxed">${data.result}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                content.classList.remove('modal-enter');
+                content.classList.add('modal-enter-active');
+            }, 10);
+            document.body.style.overflow = 'hidden'; // Stop scrolling
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('caseModal');
+            const content = document.getElementById('modalContent');
+            
+            content.classList.remove('modal-enter-active');
+            content.classList.add('modal-enter');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                document.body.style.overflow = 'auto'; // Re-enable scrolling
+            }, 300);
+        }
+
+        // Close modal on outside click
+        window.onclick = function(event) {
+            const modal = document.getElementById('caseModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+
+        // Form submission handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('successMessage').classList.remove('hidden');
+        });
+
+        // Simple smooth scroll enhancement
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
